@@ -1,0 +1,10 @@
+{"id": "p01", "question": "How long do I have to get my money back on a yearly plan?", "doc_id": "billing", "must_include": ["14 days"]}
+{"id": "p02", "question": "My phone and laptop both changed one note offline. Is anything lost?", "doc_id": "sync", "must_include": ["conflicted copy"]}
+{"id": "p03", "question": "I lost my 2FA device, what can I use instead to log in?", "doc_id": "account", "must_include": ["10 backup codes"]}
+{"id": "p04", "question": "If I close my account can I still change my mind?", "doc_id": "account", "must_include": ["30 day grace period"]}
+{"id": "p05", "question": "How big can a file I attach be on the Plus plan?", "doc_id": "export", "must_include": ["200 MB"]}
+{"id": "p06", "question": "Will my workspace stop working if my card is declined?", "doc_id": "billing", "must_include": ["read-only"]}
+{"id": "p07", "question": "Is my data stored in Europe?", "doc_id": "security", "must_include": ["Europe"]}
+{"id": "p08", "question": "Can I bring my notes over from an ENEX file?", "doc_id": "export", "must_include": ["ENEX"]}
+{"id": "p09", "question": "My gift card never showed up. What now?", "doc_id": "orders", "must_include": ["replacement"]}
+{"id": "p10", "question": "When does a downgrade kick in?", "doc_id": "billing", "must_include": ["next billing cycle"]}
