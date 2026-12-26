@@ -1,0 +1,13 @@
+Maple Print Works
+Invoice #: MPW-3310
+Invoice Date: March 3, 2026
+Due Date: March 31, 2026
+Bill To: Lakeside Bakery
+
+Description                    Qty   Unit Price     Amount
+Menu cards (pack of 100)         2        35.00      70.00
+Window posters                   3        12.00      36.00
+
+Subtotal: 106.00
+Tax (5%): 5.30
+Total: 121.30 USD

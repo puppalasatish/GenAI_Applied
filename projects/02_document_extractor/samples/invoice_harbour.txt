@@ -1,0 +1,14 @@
+HARBOUR STATIONERY CO.
+Invoice No: INV-2026-0042
+Invoice Date: 2026-03-14
+Due Date: 2026-04-13
+Bill To: Riverside Design Studio
+
+Description                    Qty   Unit Price     Amount
+Recycled paper A4 (box)          4        12.50      50.00
+Gel pens (pack of 10)            3         6.20      18.60
+Desk organiser                   1        24.90      24.90
+
+Subtotal: 93.50
+Tax (10%): 9.35
+Total: 102.85 USD
