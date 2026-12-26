@@ -1,0 +1,29 @@
+{
+  "system": "v1",
+  "cases": 14,
+  "pass_rate": 0.929,
+  "judge_agreement": 0.929,
+  "metrics": {
+    "contains_all": 0.929,
+    "token_f1": 0.668,
+    "numbers_supported": 1.0,
+    "citations_ok": 1.0,
+    "judge_score": 5.0,
+    "faithful": 1.0
+  },
+  "passed_ids": [
+    "q01",
+    "q02",
+    "q03",
+    "q04",
+    "q05",
+    "q06",
+    "q07",
+    "q09",
+    "q10",
+    "q11",
+    "q12",
+    "q13",
+    "q14"
+  ]
+}
