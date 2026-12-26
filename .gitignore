@@ -33,6 +33,10 @@ reports/
 *.mov
 *.wav
 *.mp3
+*.m4a
+*.webm
+*.flac
+transcribe_manifest.json
 
 # Editors / OS
 .vscode/
